@@ -1,0 +1,5 @@
+add_subdirectory(策略模式)
+add_subdirectory(观察者模式)
+add_subdirectory(命令模式)
+add_subdirectory(中介者模式)
+add_subdirectory(状态模式)

@@ -1,0 +1,6 @@
+add_subdirectory(代理模式)
+add_subdirectory(桥接模式)
+add_subdirectory(适配器模式)
+add_subdirectory(外观模式)
+add_subdirectory(享元模式)
+add_subdirectory(装饰模式)
